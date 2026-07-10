@@ -10,6 +10,12 @@ python3 -m http.server 4173
 
 Open `http://127.0.0.1:4173/`.
 
+## Public site
+
+GitHub Pages publishes the static app at:
+
+`https://mistazero07.github.io/OPRA-Practice/`
+
 ## What is included
 
 - 5 exam sets: Foundation Review, Clinical Integration, Calculations and Pharmacokinetics, Advanced Therapeutics, Final Mock Examination.
